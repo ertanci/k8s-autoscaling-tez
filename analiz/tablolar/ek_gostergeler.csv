@@ -1,0 +1,11 @@
+gosterge,yontem,deger,ort_eszamanli,ort_pod,dizi,ort_cpu,ort_rps,cpu_s_istek,pod_min,pod_maks,spec_min,spec_maks
+pod_basina_eszamanlilik_taban,HPA,3.2923076923076917,17.833333333333332,5.416666666666667,,,,,,,,
+pod_basina_eszamanlilik_taban,KEDA,7.962264150943395,17.583333333333332,2.2083333333333335,,,,,,,,
+pod_basina_eszamanlilik_taban,MLP,2.579545454545455,18.916666666666668,7.333333333333333,,,,,,,,
+pod_basina_eszamanlilik_taban,LR,0.9620253164556962,9.5,9.875,,,,,,,,
+pod_basina_eszamanlilik_taban,SVR,1.828125,9.75,5.333333333333333,,,,,,,,
+poisson_ort_eszamanlilik,KEDA,55.592592592592595,,,,,,,,,,
+poisson_ort_eszamanlilik,HPA,14.432558139534883,,,,,,,,,,
+keda_poisson_replika_dizisi,KEDA,13.0,,,1→2→6→16→60→51→38→43→56→44→50→48→60→52,,,,,,,
+hpa_spike_plato,HPA,80.51540535035949,,28.344827586206897,,2282.1952826895,195.99346425392676,0.011644241767841377,22.0,30.0,,
+hpa_poisson_istenen_aralik,HPA,155.0,,,,,,,,,40.0,54.0
